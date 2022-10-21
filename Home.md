@@ -4,5 +4,6 @@ You will find information about installation, configuration and usage of the plu
 # Using ABDialogsV2
 * [Installation](1.-Installation)
 * [Configuring the dialog](2.-Configuration)
-* [Calling the dialog from record form](3.-Calling-dialog-from-the-record-form)
-* [Calling the dialog from JavaScript](4.-Calling-dialog-from-JavaScript)
+* [Usage of Power Automate](3.-Usage-of-Power-Automate)
+* [Calling the dialog from record form](4.-Calling-dialog-from-the-record-form)
+* [Calling the dialog from JavaScript](5.-Calling-dialog-from-JavaScript)
